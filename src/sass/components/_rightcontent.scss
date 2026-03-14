@@ -1,0 +1,17 @@
+.rightcontent {
+    max-width: calc(100% - #{$left_width});
+    width: 100%;
+    .add_trans_sec {
+        button{
+            margin-left:auto;
+            background:#ff0000;
+            font-size: 14px;
+            border-radius:4px;
+            color:#fff;
+            border:none;
+            padding:10px 15px;
+            cursor: pointer;
+        }
+    }
+
+}

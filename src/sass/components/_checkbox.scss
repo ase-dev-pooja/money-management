@@ -1,0 +1,41 @@
+.checkbox {
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+    width: 11px;
+    height: 11px;
+    margin-left: 6px;
+    input {
+        position: relative;
+        opacity: 0;
+        cursor: pointer;
+        height: 13px;
+        width: 13px;
+        z-index: 111;
+        margin: 0;
+    }
+    input:checked ~ .checkmark:after {
+        display: block;
+    }
+    .checkmark {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 11px;
+        width: 12px;
+        background-color: transparent;
+        border: 1.5px solid black;
+        &:after {
+            content: "";
+            position: absolute;
+            display: none;
+            left: 3px;
+            top: 0.3px;
+            width: 4px;
+            height: 6px;
+            border: solid black;
+            border-width: 0 1.5px 1.5px 0;
+            transform: rotate(45deg);
+        }
+    }
+}

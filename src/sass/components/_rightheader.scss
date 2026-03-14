@@ -1,0 +1,46 @@
+.menu {
+    font-family: $sfRegular;
+    width: 380px;
+    position: relative;
+    li {
+        list-style: none;
+        font-weight: 700;
+        font-style: normal;
+        font-size: 14.5px;
+        line-height: 17.3px;
+        padding: 20px 0;
+        text-transform: uppercase;
+        text-align: center;
+        cursor: pointer;
+    }
+    button {
+        display: none;
+        position: absolute;
+        right: 0;
+        height: 100%;
+        padding: 0 17px;
+        background: $plus_btn;
+        outline: none;
+        border: none;
+        cursor: auto;
+        z-index: 999;
+        &:hover {
+            background: $plus_btn_hover;
+            color: white;
+        }
+    }
+    &:hover {
+        background: $right_header_hover;
+        color: white;
+    }
+    &:hover button {
+        display: block;
+    }
+}
+.active {
+    background: $right_header_hover;
+    color: white;
+}
+.active button {
+    display: block;
+}

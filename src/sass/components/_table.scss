@@ -1,0 +1,13 @@
+table{
+    &.trans_table{
+        width: 100%;
+        tr{
+            td{
+                width: 20%;
+                &:nth-child(2){
+                    width: 40%;
+                }
+            }
+        }
+    }
+}

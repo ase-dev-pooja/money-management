@@ -1,0 +1,86 @@
+.leftcontent {
+    max-width: $left_width;
+    width: $left_width;
+    background: $sidebar;
+    font-family: $sfRegular;
+    overflow: auto;
+    height: calc(100vh - 78px);
+    padding: 0;
+    margin: 0;
+    li {
+        @include sidebar-list;
+        text-align: center;
+        border: 0;
+        border-bottom:1px solid #fff;
+        background-color: $sidebar_list;
+        padding: 0;
+        &:hover,
+        &:focus {
+            background-color: $sidebar_list_hover;
+        }
+        a{color: #fff;padding: 20px 0;display: block;}
+        &:last-child{
+            border: 0;
+        }
+    }
+    .li {
+        @include sidebar-list;
+    }
+    .MuiAccordion-root {
+        &:before {
+            top: 0;
+        }
+        .MuiAccordionSummary-root {
+            padding: 0 !important;
+            background-color: $sidebar_list;
+            &:hover,
+            &:focus {
+                background: $sidebar_list_hover;
+            }
+            .MuiAccordionSummary-content {
+                margin: 0;
+            }
+            .MuiIconButton-edgeEnd {
+                margin: 0;
+            }
+            .MuiIconButton-root {
+                padding: 0;
+                color: white;
+                font-size: 20px;
+                margin-right: 7.29px;
+            }
+            .MuiAccordionSummary-expandIcon {
+                transform: rotate(-90deg);
+            }
+        }
+    }
+    .MuiPaper-elevation1 {
+        box-shadow: none;
+    }
+    .MuiAccordion-root.Mui-expanded {
+        margin: 0;
+        .MuiAccordionSummary-root.Mui-expanded {
+            margin: 0;
+            min-height: unset;
+            .MuiAccordionSummary-content.Mui-expanded {
+                margin: 0;
+            }
+            .MuiAccordionSummary-expandIcon.Mui-expanded {
+                transform: rotate(0deg);
+            }
+        }
+    }
+    .MuiAccordionDetails-root {
+        display: unset;
+        padding: 0;
+        li {
+            background: $accordian_list;
+            color: $accordian_list_color;
+            &:hover,
+            &:focus {
+                background: $accordian_list_hover;
+                color: white;
+            }
+        }
+    }
+}
